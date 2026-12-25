@@ -24,4 +24,6 @@ Before EMBR, I worked in strategy, finance and technology, including at Chanel, 
 
 ### See it
 
-The code is private, but the product isn't: [website](https://embrhealthcare.com) · [sample record](https://embrhealthcare.com/maya.html) · [why I built it](https://embrhealthcare.com/founder.html)
+**Code:** [ai-summary-checks](https://github.com/tiy1/ai-summary-checks) is a small, standalone version of how I check AI-written health summaries, with tests that prove the checks catch bad output.
+
+**Product:** EMBR's own code is private, but you can see the [website](https://embrhealthcare.com) · [sample record](https://embrhealthcare.com/maya.html) · [why I built it](https://embrhealthcare.com/founder.html)
